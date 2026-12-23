@@ -10,6 +10,7 @@ These days I split my time between study, family, and keeping game servers alive
 
 - 🎮 **Wonderland-Gonline** — helping fix and improve an open-source game server my family plays on, including skill-evolution, workbench and systemd deployment fixes contributed upstream
 - 🦀 **Rust-server** — a friendly New Zealand Rust server setup with Carbon plugins and free boat fuel
+- 📟 **Tranquility Base BBS** — my old two-phone-line board, back online at [bbs.mysticwoods.cc](https://bbs.mysticwoods.cc) with LORD and Trade Wars
 - 🏠 **Home lab** — Debian servers, media servers, and self-hosted services that restart themselves after a power cut
 - 📻 **Amateur radio** — working towards my licence with Franklin Amateur Radio Club
 
