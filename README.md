@@ -1,30 +1,33 @@
 # Kia ora, I'm Phillip 👋
 
-**Social work student, lifelong tinkerer, problem solver in code and in life.**
+**Mental health and addiction support student, lifelong tinkerer, problem solver in code and in life.**
 
-I'm studying Mental Health and Addiction Support at MIT Manukau in Auckland, New Zealand, on my way to work that actually helps people. Before that I spent years in IT — Unix/Linux sysadmin work, BBS days (Tranquility Base), and more home servers than is probably sensible.
+I'm studying at MIT in Auckland, New Zealand, on my way to work that helps people. Before that I spent years in IT — Unix/Linux sysadmin work, BBS days, and more home servers than is probably sensible.
 
-These days I split my time between study, family, and keeping game servers alive for the people I love.
+These days I split my time between study, family, animals, and keeping game servers alive for the people I love.
 
 ## What I'm working on
 
-- 🎮 **Wonderland-Gonline** — helping fix and improve an open-source game server my family plays on, including skill-evolution, workbench and systemd deployment fixes contributed upstream
-- 🦀 **Rust-server** — a friendly New Zealand Rust server setup with Carbon plugins and free boat fuel
-- 📟 **Tranquility Base BBS** — my old two-phone-line board, back online at [bbs.mysticwoods.cc](https://bbs.mysticwoods.cc) with LORD and Trade Wars
-- 🏠 **Home lab** — Debian servers, media servers, and self-hosted services that restart themselves after a power cut
-- 📻 **Amateur radio** — working towards my licence with Franklin Amateur Radio Club
+- 🎮 **Wonderland-Gonline** — helping fix and improve an open-source game server my family plays on, now public, with fixes contributed upstream
+- 🦀 **Mystic Woods Rust Server** — friendly New Zealand Rust server, Carbon plugins, kits, clans and gentle decay
+- ⚔️ **Forsaken World 773** — private server realms and launcher work with family
+- 🖥️ **KMN OS** — helping build a bootable Debian-based operating system ISO with an Electron shell
+- 📟 **Tranquility Base BBS** — my old board back online at bbs.mysticwoods.cc with DOVE-Net
+- 📻 **UV-5R Mini NZ RPTRS** — Auckland/NZ repeater list app for Open UV-5R Mini firmware, fixes merged upstream
+- 🏠 **Home lab** — Debian, ESXi, Home Assistant, Jellyfin/Arrs, self-hosted services, backups and fish-tank automation
+- 🎓 **MIT laptop setup** — scripts and shortcuts for study, Canvas, Teams and course folders
+- ⛏️ **Minecraft, Palworld, Valheim, Terraria and more** — small family game servers at home
 
 ## A bit about me
 
-- 🐠 Fishkeeper — cycling a planted tropical tank, planning black neon tetras, a honey gourami, pygmy cories and a bristlenose pleco
-- 🐐 Animal lover — I used to do informal animal therapy with my goat Cappy, and I'd love to bring animal therapy into my mental-health work one day
-- 🔭 Space watcher — SpaceX and Rocket Lab launches, and a Māhia trip on the wish list
-- 🎵 Love songs and 70s music, SingStar, and story-driven RPGs
-- 💻 Into computers since the late 1980s — my first was a Dick Smith System 80
-
-> "The answer to life, the universe, and everything is 42."
+- 🐠 Fishkeeper — planted tropical tank with black neon tetras, planning a honey gourami, pygmy cories and a bristlenose
+- 🐐 Animal lover — informal animal therapy with my goat Cappy, and I'd love to bring animal therapy into my mental-health work
+- 📻 Amateur radio — working towards my licence with Franklin Amateur Radio Club
+- 🔭 Space watcher — SpaceX and Rocket Lab launches, Māhia trip on the wish list
+- 🎵 Love songs and 70s music, SingStar, story-driven RPGs
+- 💻 Into computers since the late 1980s, Unix since before Linux
 
 ## Find me
 
-- 📍 Auckland, New Zealand
-- 🎓 MIT Manukau — NZ Certificate in Health and Wellbeing (Mental Health and Addiction Support)
+- 📍 Papatoetoe, Auckland, New Zealand
+- 🎓 MIT — NZ Certificate in Health and Wellbeing, Mental Health and Addiction Support, starting February 2027
