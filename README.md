@@ -2,6 +2,8 @@
 
 **Mental health and addiction support student, lifelong tinkerer, problem solver in code and in life.**
 
+> "The future is already here — it's just not very evenly distributed." — William Gibson
+
 I'm studying at MIT in Auckland, New Zealand, on my way to work that helps people. Before that I spent years in IT — Unix/Linux sysadmin work, BBS days, and more home servers than is probably sensible.
 
 These days I split my time between study, family, animals, and keeping game servers alive for the people I love.
