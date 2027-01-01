@@ -36,4 +36,4 @@ These days I split my time between study, family, animals, and keeping game serv
 ## Find me
 
 - 📍 Papatoetoe, Auckland, New Zealand
-- 🎓 MIT — NZ Certificate in Health and Wellbeing, Mental Health and Addiction Support, starting February 2027
+- 🎓 MIT — passed NZ Certificate in Study and Employment Pathways (Social Work), Level 3, in 2026; starting NZ Certificate in Health and Wellbeing, Mental Health and Addiction Support, Level 4, in February 2027
