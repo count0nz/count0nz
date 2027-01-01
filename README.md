@@ -4,6 +4,8 @@
 
 > "The future is already here — it's just not very evenly distributed." — William Gibson
 
+<img src="https://www.mysticwoods.cc/wp-content/uploads/2026/12/count-zero.jpg" alt="Cyberpunk artwork: a hooded figure looking over a neon city, with William Gibson's quote 'The future is already here — it's just not very evenly distributed.'" width="600">
+
 I'm studying at MIT in Auckland, New Zealand, on my way to work that helps people. Before that I spent years in IT — Unix/Linux sysadmin work, BBS days, and more home servers than is probably sensible.
 
 These days I split my time between study, family, animals, and keeping game servers alive for the people I love.
